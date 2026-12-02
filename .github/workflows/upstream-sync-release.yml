@@ -1,4 +1,5 @@
 name: Upstream sync and release mirror
+# Run on the default main branch; scheduled checks are staggered.
 
 on:
   schedule:
